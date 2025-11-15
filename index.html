@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flashcard App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Flashcards</h1>
+
+    <div class="deck-selector">
+      <input type="text" id="deckName" placeholder="New Deck Name">
+      <button id="createDeckBtn">Create Deck</button>
+      <select id="deckSelect"></select>
+      <button id="loadDeckBtn">Load Deck</button>
+    </div>
+
+    <div class="card-container">
+      <div class="card" id="flashcard">
+        <div class="front">Front</div>
+        <div class="back">Back</div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <input type="text" id="frontInput" placeholder="Front Text">
+      <input type="text" id="backInput" placeholder="Back Text">
+      <button id="addCardBtn">Add Card</button>
+      <button id="prevBtn">Prev</button>
+      <button id="flipBtn">Flip</button>
+      <button id="nextBtn">Next</button>
+    </div>
+
+    <div class="streak">
+      Current Streak: <span id="streakCounter">0</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
